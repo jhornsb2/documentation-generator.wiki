@@ -1,3 +1,5 @@
+[Test Folder](./test-folder/index.md)
+
 <details open>
-	<summary>[Test Folder](./test-folder/index.md)</summary>
+	<summary><a href="./test-folder/index.md">Test Folder</a></summary>
 </details>
