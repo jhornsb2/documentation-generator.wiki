@@ -12,3 +12,9 @@
 		</details>
 	</details>
 </details>
+
+<style>
+	details {
+		margin-left: 20px;
+	}
+</style>
