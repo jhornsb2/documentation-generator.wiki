@@ -1,12 +1,12 @@
 [[Test Folder|index]]
 
-<details open>
+<details>
 	<summary>com.documentation.generator.java</summary>
-	<details open>
+	<details>
 		<summary>classes</summary>
-		<details open>
+		<details>
 			<summary><a href="com.documentation.generator.java.classes.TestClass1">TestClass1</a></summary>
-			<details open>
+			<details>
 				<summary><a href="com.documentation.generator.java.classes.TestClass1.getFoo">getFoo</a></summary>
 			</details>
 		</details>
