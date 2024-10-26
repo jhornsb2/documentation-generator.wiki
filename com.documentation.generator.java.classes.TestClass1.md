@@ -14,7 +14,7 @@ A simple class to test the documentation generator.
 | foo  | String | A private field of type String. |
 | bar  | int    | A private field of type int.    |
 
-# Constructors
+## Constructors
 
 |                              Signature | Description                      |
 | -------------------------------------: | :------------------------------- |
