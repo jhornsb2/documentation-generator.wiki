@@ -9,10 +9,10 @@ A simple class to test the documentation generator.
 
 ## Public Properties
 
-| Name | Type   | Description                     |
-| ---- | ------ | ------------------------------- |
-| foo  | String | A private field of type String. |
-| bar  | int    | A private field of type int.    |
+| Name |  Type  | Description                     |
+| ---: | :----: | :------------------------------ |
+|  foo | String | A private field of type String. |
+|  bar |  int   | A private field of type int.    |
 
 ## Constructors
 
