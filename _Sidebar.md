@@ -3,7 +3,7 @@
 <ul>
 	<li>com.documentation.generator.java
 		<ul>
-			<li>classes
+			<li><details>classes
 				<ul>
 					<li><a href="com.documentation.generator.java.classes.TestClass1">TestClass1</a>
 						<ul>
@@ -11,6 +11,7 @@
 						</ul>
 					</li>
 				</ul>
+				</details>
 			</li>
 			<li>enums</li>
 			<li>interfaces</li>
