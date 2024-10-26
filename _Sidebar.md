@@ -12,6 +12,8 @@
 					</li>
 				</ul>
 			</li>
+			<li>enums</li>
+			<li>interfaces</li>
 		</ul>
 	</li>
 </ul>
